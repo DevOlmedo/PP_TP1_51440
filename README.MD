@@ -63,3 +63,9 @@ Asegurarse de tener seleccionado un JDK (versión 17 o superior) en:
 ## 📷 Salida por Consola
 
 ![Salida por Consola](assets/salida_consola.png)
+
+---
+
+## 🧠 Diagrama de Memoria
+
+![Diagrama de Memoria](assets/Diagrama_De_Memoria.png)
